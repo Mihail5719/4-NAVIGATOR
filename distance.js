@@ -26,3 +26,4 @@ const result = calculateDistancePythagoras(userLat, userLon, destLat, destLon);
 
 // Вывод результата в консоль браузера
 console.log(`Расстояние (Метод Пифагора): ${result.toFixed(2)} км`);
+// Homework 4 completed
